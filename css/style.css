@@ -249,7 +249,6 @@ body {
 /* ============ Wadah Utama (Chrome Zoom 100% = Tampilan 90%) ============ */
 .canvas-wrapper {
   width: 100%;
-  min-height: 100vh;
   display: flex;
   justify-content: center;
   position: relative;
@@ -760,6 +759,8 @@ body.page-intro .canvas-wrapper {
 
 body.page-intro .canvas-content {
   width: 1280px;
+  height: 770px;
+  min-height: unset;
   zoom: 1 !important;
 }
 
